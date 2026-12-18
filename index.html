@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devante James | Senior AI &amp; Software Engineer</title>
+  <meta name="description" content="Portfolio of Devante James, Senior AI and Software Engineer: LLM evaluation, SWE benchmarking, and full-stack engineering.">
+  <link rel="icon" href="assets/photo.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">Devante James</a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Fort Lauderdale, FL</p>
+        <h1>Devante James</h1>
+        <p class="role">Senior AI &amp; Software Engineer</p>
+        <p class="lead">I build the evaluation pipelines, coding benchmarks, and full-stack systems that tell you whether an AI model is actually getting better.</p>
+        <div class="actions">
+          <a class="btn primary" href="assets/Devante-James-Resume.pdf" download>Download resume</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+        <ul class="stats">
+          <li><strong>8+</strong><span>years in software</span></li>
+          <li><strong>3+</strong><span>years in AI training</span></li>
+          <li><strong>18K</strong><span>prompts evaluated nightly</span></li>
+        </ul>
+      </div>
+      <img class="portrait" src="assets/photo.jpg" alt="Portrait of Devante James" width="400" height="400">
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-grid">
+        <p>Senior software engineer with eight-plus years building full-stack applications, backend infrastructure, and automated testing systems, plus three-plus years in AI training and LLM evaluation. At Meta I build coding benchmarks, automated grading harnesses, and scalable evaluation pipelines for frontier AI models.</p>
+        <p>I combine software engineering depth with AI evaluation expertise: Python, Java, TypeScript, AWS, Docker, RLHF, SWE benchmarking, and adversarial testing, all aimed at improving model quality, reliability, and performance.</p>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <h2>Selected work</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>LLM evaluation pipeline</h3>
+          <p>A Python pipeline that runs 18,000 coding prompts nightly against candidate model checkpoints and flags regressions before promotion.</p>
+          <p class="tags">Python · AWS ECS · Docker · PostgreSQL</p>
+        </article>
+        <article class="card">
+          <h3>SWE-bench-style benchmarks</h3>
+          <p>Benchmark suites drawn from internal monorepo bugs, graded by pytest and Playwright checks. Human review of tasks dropped from 31% to 12%.</p>
+          <p class="tags">pytest · Playwright · Benchmark design</p>
+        </article>
+        <article class="card">
+          <h3>Model comparison console</h3>
+          <p>A Next.js and TypeScript review console for side-by-side model comparison, holding a median review time of 2.7 minutes.</p>
+          <p class="tags">Next.js · TypeScript · React</p>
+        </article>
+        <article class="card">
+          <h3>Safe code execution layer</h3>
+          <p>A hardened sandbox that guards against prompt injection and unsafe shell commands so agentic coding evaluations can run untrusted output.</p>
+          <p class="tags">Security · Docker · Red teaming</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article class="job">
+          <header>
+            <h3>AI Model Trainer, part-time <span>· Outlier</span></h3>
+            <p class="meta">Remote · 06/2023 – 10/2026</p>
+          </header>
+          <ul>
+            <li>Scored and ranked LLM solutions in Python, Java, and C++ with line-level rationales feeding RLHF preference data.</li>
+            <li>Drafted SWE benchmark tasks modeled on real GitHub issues, with hidden unit tests and reference patches; 214 accepted into the evaluation pool.</li>
+            <li>Joined a red team rotation probing models for insecure code generation and policy edge cases.</li>
+            <li>Held a 96.8% audit pass rate across 1,900+ reviewed tasks, and served as a senior reviewer contributing to rubric development.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <header>
+            <h3>Senior AI &amp; Software Engineer <span>· Meta</span></h3>
+            <p class="meta">Menlo Park, CA · 11/2024 – 11/2026</p>
+          </header>
+          <ul>
+            <li>Architect and maintain a Python LLM evaluation pipeline that runs 18,000 coding prompts nightly against candidate checkpoints and catches regressions before promotion.</li>
+            <li>Design SWE-bench-style benchmark suites from internal monorepo bugs, with pytest and Playwright checks that decide pass or fail without a human grader.</li>
+            <li>Partner with research scientists and a 6-person vendor team to turn manual rubrics into automated criteria, cutting tasks needing human review from 31% to 12%.</li>
+            <li>Harden the code execution layer against prompt injection and unsafe shell commands for agentic coding evaluations.</li>
+            <li>Maintain a Next.js and TypeScript review console for side-by-side model comparison, sustaining a 2.7 minute median review.</li>
+            <li>Scale evaluation workers on AWS ECS with a Docker sandbox per task, supporting 4x more parallel jobs on the same budget.</li>
+            <li>Own the PostgreSQL schema for prompts, completions, and grader verdicts, plus data quality checks that catch duplicated or leaked test items.</li>
+            <li>Mentor 3 engineers new to ML evaluation and turn failure analysis into targeted SFT data recommendations.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <header>
+            <h3>Senior Software Engineer <span>· Accenture</span></h3>
+            <p class="meta">Chicago, IL · 11/2020 – 10/2024</p>
+          </header>
+          <ul>
+            <li>Led backend delivery for an insurance claims platform on Java Spring Boot and C# .NET covering 2.4M policyholder records.</li>
+            <li>Defined service boundaries and API contracts across 14 distributed services, enabling independent deployment.</li>
+            <li>Introduced Playwright and JUnit test automation across 5 teams, raising regression coverage to 78% and cutting release sign-off from three days to one afternoon.</li>
+            <li>Migrated monolithic PHP modules to Laravel 8 for a retail order system, ending a holiday deployment freeze.</li>
+            <li>Containerized 14 services with Docker and built CI/CD on AWS CodePipeline.</li>
+            <li>Brought p95 reporting latency from 1,240 ms to 310 ms by tuning MySQL and PostgreSQL queries.</li>
+            <li>Prototyped the account's first production ML component, a scikit-learn claims document classifier.</li>
+            <li>Ran code reviews and design sessions for a 9-person offshore team.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <header>
+            <h3>Full Stack Engineer <span>· Cognizant</span></h3>
+            <p class="meta">Teaneck, NJ · 11/2017 – 10/2020</p>
+          </header>
+          <ul>
+            <li>Built React.js and JavaScript front ends with Node.js Express APIs for a healthcare scheduling portal used by 40+ clinics.</li>
+            <li>Implemented REST APIs in Java and C++ integration adapters for a legacy pharmacy system across two SQL Server databases.</li>
+            <li>Wrote Selenium and Jest suites for critical booking flows, and cut patient dashboard load time by 42% with code splitting.</li>
+            <li>Took part in on-call rotations and documented root causes in a shared runbook.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div><h3>Languages</h3><p>Python, TypeScript, JavaScript, Java, C#, C++, PHP, SQL</p></div>
+        <div><h3>Frontend</h3><p>React.js, Next.js, Redux, Tailwind CSS</p></div>
+        <div><h3>Backend</h3><p>Node.js, Express, Laravel, Spring Boot, .NET, REST APIs</p></div>
+        <div><h3>Cloud &amp; DevOps</h3><p>AWS (ECS, Lambda, S3, CodePipeline), Docker, Git, GitHub Actions, CI/CD, Linux</p></div>
+        <div><h3>Databases</h3><p>PostgreSQL, MySQL, SQL Server, MongoDB</p></div>
+        <div><h3>Architecture</h3><p>Distributed systems, system design, API design, microservices</p></div>
+        <div><h3>Testing &amp; Quality</h3><p>Playwright, test automation, pytest, Jest, JUnit, Selenium, code review</p></div>
+        <div><h3>AI &amp; Evaluation</h3><p>LLM evaluation, AI training, RLHF, SWE benchmarking, rubric design, red teaming, model annotation</p></div>
+        <div><h3>Collaboration</h3><p>Mentoring, stakeholder communication, cross-functional work, technical writing</p></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="edu">
+        <article><h3>M.S. Computer Engineering</h3><p>Florida Atlantic University · 2015 – 2017</p></article>
+        <article><h3>B.S. Computer Engineering</h3><p>Florida Atlantic University · 2011 – 2015</p></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="lead">Open to senior engineering and AI evaluation roles. The quickest way to reach me is email or phone.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:jamesdevante007@gmail.com">jamesdevante007@gmail.com</a></li>
+        <li><span>Phone</span><a href="tel:+19546585384">+1 (954) 658-5384</a></li>
+        <li><span>LinkedIn</span><a href="https://linkedin.com/in/devante-james" target="_blank" rel="noopener">linkedin.com/in/devante-james</a></li>
+        <li><span>GitHub</span><a href="https://github.com/ratiogamo" target="_blank" rel="noopener">github.com/ratiogamo</a></li>
+        <li><span>Location</span>Fort Lauderdale, FL, USA</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Devante James</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
